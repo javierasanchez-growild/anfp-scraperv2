@@ -1061,3 +1061,9 @@ fecha_captura,Metrica,Equipo/Jugador,Valor,Detalle
 2026-11-30,Promedio goles/partido,Liga,2.85,proxy de xG (no oficial)
 2026-11-30,Goleador absoluto,Fernando Zampedri,30,Universidad Católica
 2026-11-30,Promedio xG/partido,Liga,N/D,requiere proveedor de pago (Opta/Sofascore)
+2026-12-02,Racha invicto,Deportes La Serena,5,partidos sin perder
+2026-12-02,Mas derrotas seguidas,Palestino,4,derrotas consecutivas
+2026-12-02,Mejor defensa,Universidad de Chile,23,goles recibidos
+2026-12-02,Promedio goles/partido,Liga,2.85,proxy de xG (no oficial)
+2026-12-02,Goleador absoluto,Fernando Zampedri,30,Universidad Católica
+2026-12-02,Promedio xG/partido,Liga,N/D,requiere proveedor de pago (Opta/Sofascore)
