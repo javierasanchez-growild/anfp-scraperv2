@@ -1,24 +1,4 @@
 liga,torneo,season,pos,jugador,equipo,goles,asistencias,partidos
-chile,Primera División,2022,1,F. Zampedri,U. Catolica,18,,29
-chile,Primera División,2022,2,J. Lucero,Colo Colo,15,5.0,26
-chile,Primera División,2022,3,G. Lezcano,Cobresal,15,4.0,28
-chile,Primera División,2022,4,L. Passerini,Union La Calera,12,7.0,26
-chile,Primera División,2022,5,J. Abrigo,Coquimbo Unido,12,5.0,22
-chile,Primera División,2022,6,A. Aravena,Nublense,11,3.0,30
-chile,Primera División,2022,7,C. Waterman,Cobresal,11,1.0,24
-chile,Primera División,2022,8,D. Coelho,Curico Unido,10,3.0,27
-chile,Primera División,2022,9,L. Garate,Union Espanola,10,1.0,27
-chile,Primera División,2022,10,G. Costa,Colo Colo,10,4.0,24
-chile,Primera División,2022,11,C. Palacios,Universidad de Chile,10,1.0,20
-chile,Primera División,2022,12,L. Palacios,A. Italiano,9,1.0,14
-chile,Primera División,2022,13,P. Rubio,Nublense,8,3.0,28
-chile,Primera División,2022,14,R. Holgado,Curico Unido,8,1.0,26
-chile,Primera División,2022,15,N. Guerra,Nublense,8,3.0,23
-chile,Primera División,2022,16,S. Sáez,Union La Calera,7,3.0,29
-chile,Primera División,2022,17,M. Salas,Palestino,7,3.0,12
-chile,Primera División,2022,18,M. Campos,Everton de Vina,7,2.0,23
-chile,Primera División,2022,19,B. Barticciotto,U. Catolica,7,2.0,19
-chile,Primera División,2022,20,D. Osorio,Universidad de Chile,7,,27
 chile,Primera División,2023,1,C. Waterman,Coquimbo Unido,20,4.0,50
 chile,Primera División,2023,2,F. Zampedri,U. Catolica,17,2.0,26
 chile,Primera División,2023,3,D. Coelho,Cobresal,16,2.0,60
@@ -59,26 +39,6 @@ chile,Primera División,2024,17,D. González,Union Espanola,7,1.0,28
 chile,Primera División,2024,18,A. Uribe,Union Espanola,7,10.0,30
 chile,Primera División,2024,19,C. Palacios,Colo Colo,7,4.0,23
 chile,Primera División,2024,20,M. Guerrero,Universidad de Chile,6,4.0,26
-premier,Premier League,2022,1,E. Haaland,Manchester City,36,8.0,36
-premier,Premier League,2022,2,H. Kane,Tottenham,30,3.0,38
-premier,Premier League,2022,3,I. Toney,Brentford,20,4.0,33
-premier,Premier League,2022,4,Mohamed Salah,Liverpool,19,12.0,38
-premier,Premier League,2022,5,C. Wilson,Newcastle,18,5.0,32
-premier,Premier League,2022,6,M. Rashford,Manchester United,17,5.0,35
-premier,Premier League,2022,7,M. Ødegaard,Arsenal,15,7.0,37
-premier,Premier League,2022,8,Gabriel Martinelli,Arsenal,15,5.0,36
-premier,Premier League,2022,9,O. Watkins,Aston Villa,15,6.0,37
-premier,Premier League,2022,10,B. Saka,Arsenal,14,11.0,38
-premier,Premier League,2022,11,A. Mitrović,Fulham,14,1.0,24
-premier,Premier League,2022,12,H. Barnes,Leicester,13,1.0,34
-premier,Premier League,2022,13,Rodrigo,Leeds,13,1.0,31
-premier,Premier League,2022,14,P. Foden,Manchester City,11,5.0,33
-premier,Premier League,2022,15,Roberto Firmino,Liverpool,11,4.0,25
-premier,Premier League,2022,16,M. Almirón,Newcastle,11,2.0,34
-premier,Premier League,2022,17,Gabriel Jesus,Arsenal,11,6.0,26
-premier,Premier League,2022,18,Son Heung-Min,Tottenham,10,6.0,36
-premier,Premier League,2022,19,T. Awoniyi,Nottingham Forest,10,1.0,29
-premier,Premier League,2022,20,J. Maddison,Leicester,10,9.0,30
 premier,Premier League,2023,1,E. Haaland,Manchester City,27,5.0,32
 premier,Premier League,2023,2,Matheus Cunha,Manchester United,24,14.0,64
 premier,Premier League,2023,3,C. Palmer,Manchester City,22,22.0,34
@@ -119,26 +79,6 @@ premier,Premier League,2024,17,A. Garnacho,Chelsea,12,4.0,72
 premier,Premier League,2024,18,L. Delap,Ipswich,12,2.0,37
 premier,Premier League,2024,19,R. Jiménez,Fulham,12,3.0,38
 premier,Premier League,2024,20,J. Kluivert,Bournemouth,12,6.0,34
-laliga,La Liga,2022,1,A. Sørloth,Real Sociedad,24,6.0,68
-laliga,La Liga,2022,2,R. Lewandowski,Barcelona,23,7.0,34
-laliga,La Liga,2022,3,M. Braithwaite,Barcelona,20,4.0,62
-laliga,La Liga,2022,4,K. Benzema,Real Madrid,19,3.0,24
-laliga,La Liga,2022,5,C. Larin,Valladolid,16,6.0,39
-laliga,La Liga,2022,6,Joselu,Espanyol,16,2.0,34
-laliga,La Liga,2022,7,A. Griezmann,Atletico Madrid,15,16.0,38
-laliga,La Liga,2022,8,V. Muriqi,Mallorca,15,3.0,35
-laliga,La Liga,2022,9,Borja Iglesias,Real Betis,15,3.0,35
-laliga,La Liga,2022,10,E. Ünal,Getafe,14,3.0,35
-laliga,La Liga,2022,11,Álvaro Morata,Atletico Madrid,13,2.0,36
-laliga,La Liga,2022,12,V. Castellanos,Girona,13,,35
-laliga,La Liga,2022,13,Darder,Mallorca,12,6.0,76
-laliga,La Liga,2022,14,N. Jackson,Villarreal,12,4.0,29
-laliga,La Liga,2022,15,Iago Aspas,Celta Vigo,12,3.0,37
-laliga,La Liga,2022,16,Gabri Veiga,Celta Vigo,11,4.0,36
-laliga,La Liga,2022,17,Vinícius Júnior,Real Madrid,10,9.0,33
-laliga,La Liga,2022,18,I. Williams,Athletic Club,10,3.0,36
-laliga,La Liga,2022,19,Oihan Sancet,Athletic Club,10,2.0,36
-laliga,La Liga,2022,20,Marco Asensio,Real Madrid,9,6.0,31
 laliga,La Liga,2023,1,A. Dovbyk,Girona,24,8.0,36
 laliga,La Liga,2023,2,A. Sørloth,Villarreal,23,6.0,34
 laliga,La Liga,2023,3,J. Bellingham,Real Madrid,19,6.0,32
@@ -179,26 +119,6 @@ laliga,La Liga,2024,17,C. Stuani,Girona,11,2.0,38
 laliga,La Liga,2024,18,Alfon González,Sevilla,10,4.0,61
 laliga,La Liga,2024,19,Fábio Silva,Las Palmas,10,3.0,24
 laliga,La Liga,2024,20,M. Arambarri,Getafe,10,0.0,35
-seriea,Serie A,2022,1,V. Osimhen,Napoli,26,4.0,32
-seriea,Serie A,2022,2,M&apos;Bala Nzola,Fiorentina,26,4.0,64
-seriea,Serie A,2022,3,Lautaro Martínez,Inter,21,6.0,38
-seriea,Serie A,2022,4,R. Lukaku,Napoli,20,12.0,51
-seriea,Serie A,2022,5,A. Rabiot,AC Milan,16,8.0,64
-seriea,Serie A,2022,6,B. Dia,Salernitana,16,6.0,34
-seriea,Serie A,2022,7,Rafael Leão,AC Milan,15,8.0,35
-seriea,Serie A,2022,8,A. Lookman,Atalanta,13,6.0,32
-seriea,Serie A,2022,9,O. Giroud,AC Milan,13,5.0,33
-seriea,Serie A,2022,10,N. Cambiaghi,Bologna,12,2.0,59
-seriea,Serie A,2022,11,M. Kean,Fiorentina,12,,58
-seriea,Serie A,2022,12,A. Sanabria,Torino,12,4.0,33
-seriea,Serie A,2022,13,K. Kvaratskhelia,Napoli,12,10.0,34
-seriea,Serie A,2022,14,C. Immobile,Lazio,12,5.0,31
-seriea,Serie A,2022,15,P. Dybala,AS Roma,12,6.0,27
-seriea,Serie A,2022,16,D. Berardi,Sassuolo,12,7.0,26
-seriea,Serie A,2022,17,R. Orsolini,Bologna,11,4.0,32
-seriea,Serie A,2022,18,C. Ngonge,Napoli,10,2.0,34
-seriea,Serie A,2022,19,M. Zaccagni,Lazio,10,6.0,35
-seriea,Serie A,2022,20,Beto,Udinese,10,1.0,33
 seriea,Serie A,2023,1,Lautaro Martínez,Inter,24,3.0,33
 seriea,Serie A,2023,2,D. Vlahović,Juventus,16,4.0,33
 seriea,Serie A,2023,3,O. Giroud,AC Milan,15,8.0,35
@@ -239,26 +159,6 @@ seriea,Serie A,2024,17,R. Piccoli,Cagliari,10,1.0,37
 seriea,Serie A,2024,18,V. Castellanos,Lazio,10,3.0,31
 seriea,Serie A,2024,19,Pedro,Lazio,10,1.0,36
 seriea,Serie A,2024,20,D. Vlahović,Juventus,10,4.0,32
-bundesliga,Bundesliga,2022,1,S. Guirassy,Borussia Dortmund,23,2.0,47
-bundesliga,Bundesliga,2022,2,M. Bülter,1. FC Köln,22,2.0,66
-bundesliga,Bundesliga,2022,3,E. Demirović,VfB Stuttgart,16,12.0,60
-bundesliga,Bundesliga,2022,4,C. Nkunku,RB Leipzig,16,4.0,25
-bundesliga,Bundesliga,2022,5,N. Füllkrug,Werder Bremen,16,5.0,28
-bundesliga,Bundesliga,2022,6,R. Kolo Muani,Eintracht Frankfurt,15,11.0,32
-bundesliga,Bundesliga,2022,7,V. Grifo,SC Freiburg,15,5.0,33
-bundesliga,Bundesliga,2022,8,S. Gnabry,Bayern München,14,5.0,34
-bundesliga,Bundesliga,2022,9,G. Reyna,Borussia Mönchengladbach,14,4.0,50
-bundesliga,Bundesliga,2022,10,M. Thuram,Borussia Mönchengladbach,13,6.0,31
-bundesliga,Bundesliga,2022,11,M. Richter,FSV Mainz 05,12,10.0,59
-bundesliga,Bundesliga,2022,12,J. Musiala,Bayern München,12,10.0,33
-bundesliga,Bundesliga,2022,13,J. Hofmann,Borussia Mönchengladbach,12,9.0,31
-bundesliga,Bundesliga,2022,14,M. Ducksch,Werder Bremen,12,6.0,34
-bundesliga,Bundesliga,2022,15,A. Kramarić,1899 Hoffenheim,12,3.0,32
-bundesliga,Bundesliga,2022,16,S. Becker,Union Berlin,11,7.0,34
-bundesliga,Bundesliga,2022,17,D. Lukebakio,Hertha BSC,11,3.0,32
-bundesliga,Bundesliga,2022,18,R. Dōan,Eintracht Frankfurt,10,8.0,66
-bundesliga,Bundesliga,2022,19,A. Hložek,1899 Hoffenheim,10,6.0,61
-bundesliga,Bundesliga,2022,20,M. Gregoritsch,SC Freiburg,10,4.0,30
 bundesliga,Bundesliga,2023,1,H. Kane,Bayern München,36,8.0,32
 bundesliga,Bundesliga,2023,2,S. Guirassy,VfB Stuttgart,28,3.0,28
 bundesliga,Bundesliga,2023,3,L. Openda,RB Leipzig,24,7.0,34
@@ -299,26 +199,6 @@ bundesliga,Bundesliga,2024,17,A. Kramarić,1899 Hoffenheim,11,8.0,32
 bundesliga,Bundesliga,2024,18,X. Simons,RB Leipzig,10,6.0,25
 bundesliga,Bundesliga,2024,19,J. Stage,Werder Bremen,10,5.0,29
 bundesliga,Bundesliga,2024,20,P. Nebel,FSV Mainz 05,10,4.0,31
-ligue1,Ligue 1,2022,1,F. Balogun,Monaco,42,4.0,74
-ligue1,Ligue 1,2022,2,Kylian Mbappé,Paris Saint Germain,29,5.0,34
-ligue1,Ligue 1,2022,3,A. Lacazette,Lyon,27,5.0,35
-ligue1,Ligue 1,2022,4,J. David,Lille,24,4.0,37
-ligue1,Ligue 1,2022,5,L. Openda,Lens,21,4.0,38
-ligue1,Ligue 1,2022,6,H. Diallo,Strasbourg,20,1.0,37
-ligue1,Ligue 1,2022,7,E. Wahi,Montpellier,19,5.0,33
-ligue1,Ligue 1,2022,8,W. Ben Yedder,Monaco,19,6.0,32
-ligue1,Ligue 1,2022,9,T. Moffi,Lorient,18,3.0,34
-ligue1,Ligue 1,2022,10,L. Messi,Paris Saint Germain,16,16.0,32
-ligue1,Ligue 1,2022,11,G. Laborde,Rennes,15,6.0,37
-ligue1,Ligue 1,2022,12,A. Gouiri,Nice,15,,37
-ligue1,Ligue 1,2022,13,S. Fofana,Lens,14,10.0,71
-ligue1,Ligue 1,2022,14,A. Sánchez,Marseille,14,3.0,35
-ligue1,Ligue 1,2022,15,L. Blas,Rennes,14,10.0,75
-ligue1,Ligue 1,2022,16,Neymar,Paris Saint Germain,13,11.0,20
-ligue1,Ligue 1,2022,17,B. Embolo,Monaco,12,2.0,32
-ligue1,Ligue 1,2022,18,T. Dallinga,Toulouse,12,1.0,37
-ligue1,Ligue 1,2022,19,Mama Baldé,Estac Troyes,12,3.0,34
-ligue1,Ligue 1,2022,20,T. Savanier,Montpellier,12,4.0,30
 ligue1,Ligue 1,2023,1,Kylian Mbappé,Paris Saint Germain,27,7.0,29
 ligue1,Ligue 1,2023,2,J. David,Lille,19,4.0,34
 ligue1,Ligue 1,2023,3,A. Lacazette,Lyon,19,2.0,29
@@ -359,26 +239,6 @@ ligue1,Ligue 1,2024,17,M. Camara,Rennes,10,6.0,68
 ligue1,Ligue 1,2024,18,Andrey Santos,Strasbourg,10,3.0,32
 ligue1,Ligue 1,2024,19,H. Traorè,Auxerre,10,2.0,26
 ligue1,Ligue 1,2024,20,Gonçalo Ramos,Paris Saint Germain,10,3.0,22
-brasileirao,Serie A,2022,1,G. Cano,Fluminense,26,3.0,38
-brasileirao,Serie A,2022,2,Pedro Raul,Goias,19,2.0,34
-brasileirao,Serie A,2022,3,J. Calleri,Sao Paulo,18,2.0,36
-brasileirao,Serie A,2022,4,Bissoli,Atletico Paranaense,14,,32
-brasileirao,Serie A,2022,5,Marcos Leonardo,Santos,13,2.0,35
-brasileirao,Serie A,2022,6,Rony,Palmeiras,12,2.0,33
-brasileirao,Serie A,2022,7,Hulk,Atletico-MG,12,1.0,25
-brasileirao,Serie A,2022,8,D. Terans,Atletico Paranaense,12,4.0,31
-brasileirao,Serie A,2022,9,Pedro,Flamengo,11,2.0,24
-brasileirao,Serie A,2022,10,Gabriel Barbosa,Flamengo,11,1.0,29
-brasileirao,Serie A,2022,11,Luciano,Sao Paulo,11,2.0,31
-brasileirao,Serie A,2022,12,Luan Cândido,RB Bragantino,11,,32
-brasileirao,Serie A,2022,13,Róger Guedes,Corinthians,10,1.0,36
-brasileirao,Serie A,2022,14,S. Mendoza,Ceara,10,1.0,29
-brasileirao,Serie A,2022,15,G. Gómez,Palmeiras,9,,30
-brasileirao,Serie A,2022,16,Alef Manga,Coritiba,9,5.0,35
-brasileirao,Serie A,2022,17,Alemão,Internacional,8,5.0,34
-brasileirao,Serie A,2022,18,Wellington Rato,Atletico Goianiense,8,3.0,36
-brasileirao,Serie A,2022,19,Yuri Alberto,Corinthians,8,1.0,20
-brasileirao,Serie A,2022,20,Léo Gamalho,Coritiba,8,,28
 brasileirao,Serie A,2023,1,Tiquinho Soares,Santos,34,8.0,65
 brasileirao,Serie A,2023,2,Paulinho,Atletico-MG,18,1.0,35
 brasileirao,Serie A,2023,3,Everaldo,Fluminense,18,2.0,64
@@ -419,26 +279,6 @@ brasileirao,Serie A,2024,17,R. Borré,Internacional,9,3.0,23
 brasileirao,Serie A,2024,18,Matheus Pereira,Cruzeiro,8,7.0,34
 brasileirao,Serie A,2024,19,J. Savarino,Botafogo,8,7.0,28
 brasileirao,Serie A,2024,20,Jean Carlos,Criciuma,8,4.0,48
-argentina,Liga Profesional Argentina,2022,1,M. Retegui,Tigre,22,4.0,40
-argentina,Liga Profesional Argentina,2022,2,E. Copetti,Racing Club,19,4.0,40
-argentina,Liga Profesional Argentina,2022,3,M. Boselli,Estudiantes L.P.,17,1.0,33
-argentina,Liga Profesional Argentina,2022,4,F. Cristaldo,Huracan,17,10.0,41
-argentina,Liga Profesional Argentina,2022,5,R. López,Central Cordoba de Santiago,16,4.0,30
-argentina,Liga Profesional Argentina,2022,6,M. Cauteruccio,Aldosivi,15,3.0,29
-argentina,Liga Profesional Argentina,2022,7,L. Díaz,Estudiantes L.P.,12,4.0,34
-argentina,Liga Profesional Argentina,2022,8,D. Benedetto,Boca Juniors,12,2.0,31
-argentina,Liga Profesional Argentina,2022,9,M. Ojeda,Godoy Cruz,12,12.0,41
-argentina,Liga Profesional Argentina,2022,10,C. Colmán,Arsenal Sarandi,11,2.0,32
-argentina,Liga Profesional Argentina,2022,11,S. Rodríguez,Godoy Cruz,11,1.0,38
-argentina,Liga Profesional Argentina,2022,12,G. Ávalos,Argentinos JRS,11,7.0,35
-argentina,Liga Profesional Argentina,2022,13,J. Álvarez,River Plate,11,2.0,17
-argentina,Liga Profesional Argentina,2022,14,S. Lomónaco,Arsenal Sarandi,11,5.0,38
-argentina,Liga Profesional Argentina,2022,15,L. Janson,Velez Sarsfield,11,3.0,39
-argentina,Liga Profesional Argentina,2022,16,L. Janson,Velez Sarsfield,11,3.0,39
-argentina,Liga Profesional Argentina,2022,17,L. Rodríguez,Colon Santa Fe,11,4.0,31
-argentina,Liga Profesional Argentina,2022,18,F. Kruspzky,Arsenal Sarandi,10,5.0,37
-argentina,Liga Profesional Argentina,2022,19,R. Ábila,Colon Santa Fe,10,1.0,35
-argentina,Liga Profesional Argentina,2022,20,A. Bareiro,San Lorenzo,10,3.0,35
 argentina,Copa de la Liga Profesional,2023,1,G. Ávalos,Independiente,33,6.0,72
 argentina,Copa de la Liga Profesional,2023,2,A. Martínez,Instituto Cordoba,16,4.0,38
 argentina,Copa de la Liga Profesional,2023,3,L. Gondou,Argentinos JRS,15,,36

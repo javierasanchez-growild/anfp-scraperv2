@@ -1,20 +1,4 @@
 liga,torneo,season,pos,equipo,pts,pj,g,e,p,gf,gc,dif
-chile,Primera División,2022,1,Colo Colo,63,30,18,9,3,54,17,37
-chile,Primera División,2022,2,Nublense,52,30,14,10,6,46,32,14
-chile,Primera División,2022,3,Curico Unido,49,30,13,10,7,48,30,18
-chile,Primera División,2022,4,Cobresal,45,30,13,6,11,44,39,5
-chile,Primera División,2022,5,U. Catolica,45,30,13,6,11,41,38,3
-chile,Primera División,2022,6,A. Italiano,45,30,12,9,9,44,42,2
-chile,Primera División,2022,7,O'Higgins,44,30,11,11,8,31,31,0
-chile,Primera División,2022,8,Palestino,43,29,11,10,8,42,35,7
-chile,Primera División,2022,9,Everton de Vina,42,30,9,15,6,40,27,13
-chile,Primera División,2022,10,Union La Calera,39,30,9,12,9,36,40,-4
-chile,Primera División,2022,11,Union Espanola,37,30,10,7,13,37,44,-7
-chile,Primera División,2022,12,Huachipato,35,30,10,5,15,32,46,-14
-chile,Primera División,2022,13,Universidad de Chile,30,30,8,6,16,35,50,-15
-chile,Primera División,2022,14,Coquimbo Unido,27,30,7,6,17,32,52,-20
-chile,Primera División,2022,15,D. La Serena,27,30,7,6,17,28,56,-28
-chile,Primera División,2022,16,Antofagasta,26,29,6,8,15,23,34,-11
 chile,Primera División,2023,1,Huachipato,57,30,17,6,7,48,30,18
 chile,Primera División,2023,2,Cobresal,56,30,16,8,6,56,39,17
 chile,Primera División,2023,3,Colo Colo,54,30,15,9,6,45,29,16
@@ -47,26 +31,6 @@ chile,Primera División,2024,13,Cobresal,33,30,8,9,13,42,51,-9
 chile,Primera División,2024,14,O'Higgins,31,30,8,7,15,34,53,-19
 chile,Primera División,2024,15,Cobreloa,31,30,9,4,17,33,62,-29
 chile,Primera División,2024,16,Deportes Copiapo,24,30,7,3,20,40,61,-21
-premier,Premier League,2022,1,Manchester City,89,38,28,5,5,94,33,61
-premier,Premier League,2022,2,Arsenal,84,38,26,6,6,88,43,45
-premier,Premier League,2022,3,Manchester United,75,38,23,6,9,58,43,15
-premier,Premier League,2022,4,Newcastle,71,38,19,14,5,68,33,35
-premier,Premier League,2022,5,Liverpool,67,38,19,10,9,75,47,28
-premier,Premier League,2022,6,Brighton,62,38,18,8,12,72,53,19
-premier,Premier League,2022,7,Aston Villa,61,38,18,7,13,51,46,5
-premier,Premier League,2022,8,Tottenham,60,38,18,6,14,70,63,7
-premier,Premier League,2022,9,Brentford,59,38,15,14,9,58,46,12
-premier,Premier League,2022,10,Fulham,52,38,15,7,16,55,53,2
-premier,Premier League,2022,11,Crystal Palace,45,38,11,12,15,40,49,-9
-premier,Premier League,2022,12,Chelsea,44,38,11,11,16,38,47,-9
-premier,Premier League,2022,13,Wolves,41,38,11,8,19,31,58,-27
-premier,Premier League,2022,14,West Ham,40,38,11,7,20,42,55,-13
-premier,Premier League,2022,15,Bournemouth,39,38,11,6,21,37,71,-34
-premier,Premier League,2022,16,Nottingham Forest,38,38,9,11,18,38,68,-30
-premier,Premier League,2022,17,Everton,36,38,8,12,18,34,57,-23
-premier,Premier League,2022,18,Leicester,34,38,9,7,22,51,68,-17
-premier,Premier League,2022,19,Leeds,31,38,7,10,21,48,78,-30
-premier,Premier League,2022,20,Southampton,25,38,6,7,25,36,73,-37
 premier,Premier League,2023,1,Manchester City,91,38,28,7,3,96,34,62
 premier,Premier League,2023,2,Arsenal,89,38,28,5,5,91,29,62
 premier,Premier League,2023,3,Liverpool,82,38,24,10,4,86,41,45
@@ -107,26 +71,6 @@ premier,Premier League,2024,17,Tottenham,38,38,11,5,22,64,65,-1
 premier,Premier League,2024,18,Leicester,25,38,6,7,25,33,80,-47
 premier,Premier League,2024,19,Ipswich,22,38,4,10,24,36,82,-46
 premier,Premier League,2024,20,Southampton,12,38,2,6,30,26,86,-60
-laliga,La Liga,2022,1,Barcelona,88,38,28,4,6,70,20,50
-laliga,La Liga,2022,2,Real Madrid,78,38,24,6,8,75,36,39
-laliga,La Liga,2022,3,Atletico Madrid,77,38,23,8,7,70,33,37
-laliga,La Liga,2022,4,Real Sociedad,71,38,21,8,9,51,35,16
-laliga,La Liga,2022,5,Villarreal,64,38,19,7,12,59,40,19
-laliga,La Liga,2022,6,Real Betis,60,38,17,9,12,46,41,5
-laliga,La Liga,2022,7,Osasuna,53,38,15,8,15,37,42,-5
-laliga,La Liga,2022,8,Athletic Club,51,38,14,9,15,47,43,4
-laliga,La Liga,2022,9,Mallorca,50,38,14,8,16,37,43,-6
-laliga,La Liga,2022,10,Girona,49,38,13,10,15,58,55,3
-laliga,La Liga,2022,11,Rayo Vallecano,49,38,13,10,15,45,53,-8
-laliga,La Liga,2022,12,Sevilla,49,38,13,10,15,47,54,-7
-laliga,La Liga,2022,13,Celta Vigo,43,38,11,10,17,43,53,-10
-laliga,La Liga,2022,14,Cadiz,42,38,10,12,16,30,53,-23
-laliga,La Liga,2022,15,Getafe,42,38,10,12,16,34,45,-11
-laliga,La Liga,2022,16,Valencia,42,38,11,9,18,42,45,-3
-laliga,La Liga,2022,17,Almeria,41,38,11,8,19,49,65,-16
-laliga,La Liga,2022,18,Valladolid,40,38,11,7,20,33,63,-30
-laliga,La Liga,2022,19,Espanyol,37,38,8,13,17,52,69,-17
-laliga,La Liga,2022,20,Elche,25,38,5,10,23,30,67,-37
 laliga,La Liga,2023,1,Real Madrid,95,38,29,8,1,87,26,61
 laliga,La Liga,2023,2,Barcelona,85,38,26,7,5,79,44,35
 laliga,La Liga,2023,3,Girona,81,38,25,6,7,85,46,39
@@ -167,26 +111,6 @@ laliga,La Liga,2024,17,Sevilla,41,38,10,11,17,42,55,-13
 laliga,La Liga,2024,18,Leganes,40,38,9,13,16,39,56,-17
 laliga,La Liga,2024,19,Las Palmas,32,38,8,8,22,40,61,-21
 laliga,La Liga,2024,20,Valladolid,16,38,4,4,30,26,90,-64
-seriea,Serie A,2022,1,Napoli,90,38,28,6,4,77,28,49
-seriea,Serie A,2022,2,Lazio,74,38,22,8,8,60,30,30
-seriea,Serie A,2022,3,Inter,72,38,23,3,12,71,42,29
-seriea,Serie A,2022,4,AC Milan,70,38,20,10,8,64,43,21
-seriea,Serie A,2022,5,Atalanta,64,38,19,7,12,66,48,18
-seriea,Serie A,2022,6,AS Roma,63,38,18,9,11,50,38,12
-seriea,Serie A,2022,7,Juventus,62,38,22,6,10,56,33,23
-seriea,Serie A,2022,8,Fiorentina,56,38,15,11,12,53,43,10
-seriea,Serie A,2022,9,Bologna,54,38,14,12,12,53,49,4
-seriea,Serie A,2022,10,Torino,53,38,14,11,13,42,41,1
-seriea,Serie A,2022,11,Monza,52,38,14,10,14,48,52,-4
-seriea,Serie A,2022,12,Udinese,46,38,11,13,14,47,48,-1
-seriea,Serie A,2022,13,Sassuolo,45,38,12,9,17,47,61,-14
-seriea,Serie A,2022,14,Empoli,43,38,10,13,15,37,49,-12
-seriea,Serie A,2022,15,Salernitana,42,38,9,15,14,48,62,-14
-seriea,Serie A,2022,16,Lecce,36,38,8,12,18,33,46,-13
-seriea,Serie A,2022,17,Spezia,31,38,6,13,19,31,62,-31
-seriea,Serie A,2022,18,Verona,31,38,7,10,21,31,59,-28
-seriea,Serie A,2022,19,Cremonese,27,38,5,12,21,36,69,-33
-seriea,Serie A,2022,20,Sampdoria,19,38,3,10,25,24,71,-47
 seriea,Serie A,2023,1,Inter,94,38,29,7,2,89,22,67
 seriea,Serie A,2023,2,AC Milan,75,38,22,9,7,76,49,27
 seriea,Serie A,2023,3,Juventus,71,38,19,14,5,54,31,23
@@ -227,24 +151,6 @@ seriea,Serie A,2024,17,Lecce,34,38,8,10,20,27,58,-31
 seriea,Serie A,2024,18,Empoli,31,38,6,13,19,33,59,-26
 seriea,Serie A,2024,19,Venezia,29,38,5,14,19,32,56,-24
 seriea,Serie A,2024,20,Monza,18,38,3,9,26,28,69,-41
-bundesliga,Bundesliga,2022,1,Bayern Munich,71,34,21,8,5,92,38,54
-bundesliga,Bundesliga,2022,2,Borussia Dortmund,71,34,22,5,7,83,44,39
-bundesliga,Bundesliga,2022,3,RB Leipzig,66,34,20,6,8,64,41,23
-bundesliga,Bundesliga,2022,4,Union Berlin,62,34,18,8,8,51,38,13
-bundesliga,Bundesliga,2022,5,SC Freiburg,59,34,17,8,9,51,44,7
-bundesliga,Bundesliga,2022,6,Bayer Leverkusen,50,34,14,8,12,57,49,8
-bundesliga,Bundesliga,2022,7,Eintracht Frankfurt,50,34,13,11,10,58,52,6
-bundesliga,Bundesliga,2022,8,VfL Wolfsburg,49,34,13,10,11,57,48,9
-bundesliga,Bundesliga,2022,9,FSV Mainz 05,46,34,12,10,12,54,55,-1
-bundesliga,Bundesliga,2022,10,Borussia Monchengladbach,43,34,11,10,13,52,55,-3
-bundesliga,Bundesliga,2022,11,FC Koln,42,34,10,12,12,49,54,-5
-bundesliga,Bundesliga,2022,12,1899 Hoffenheim,36,34,10,6,18,48,57,-9
-bundesliga,Bundesliga,2022,13,Werder Bremen,36,34,10,6,18,51,64,-13
-bundesliga,Bundesliga,2022,14,VfL BOCHUM,35,34,10,5,19,40,72,-32
-bundesliga,Bundesliga,2022,15,FC Augsburg,34,34,9,7,18,42,63,-21
-bundesliga,Bundesliga,2022,16,VfB Stuttgart,33,34,7,12,15,45,57,-12
-bundesliga,Bundesliga,2022,17,FC Schalke 04,31,34,7,10,17,35,71,-36
-bundesliga,Bundesliga,2022,18,Hertha Berlin,29,34,7,8,19,42,69,-27
 bundesliga,Bundesliga,2023,1,Bayer Leverkusen,90,34,28,6,0,89,24,65
 bundesliga,Bundesliga,2023,2,VfB Stuttgart,73,34,23,4,7,78,39,39
 bundesliga,Bundesliga,2023,3,Bayern Munich,72,34,23,3,8,94,45,49
@@ -281,26 +187,6 @@ bundesliga,Bundesliga,2024,15,1899 Hoffenheim,32,34,7,11,16,46,68,-22
 bundesliga,Bundesliga,2024,16,1. FC Heidenheim,29,34,8,5,21,37,64,-27
 bundesliga,Bundesliga,2024,17,Holstein Kiel,25,34,6,7,21,49,80,-31
 bundesliga,Bundesliga,2024,18,VfL Bochum,25,34,6,7,21,33,67,-34
-ligue1,Ligue 1,2022,1,Paris Saint Germain,85,38,27,4,7,89,40,49
-ligue1,Ligue 1,2022,2,Lens,84,38,25,9,4,68,29,39
-ligue1,Ligue 1,2022,3,Marseille,73,38,22,7,9,67,40,27
-ligue1,Ligue 1,2022,4,Rennes,68,38,21,5,12,69,39,30
-ligue1,Ligue 1,2022,5,Lille,67,38,19,10,9,65,44,21
-ligue1,Ligue 1,2022,6,Monaco,65,38,19,8,11,70,58,12
-ligue1,Ligue 1,2022,7,Lyon,62,38,18,8,12,65,47,18
-ligue1,Ligue 1,2022,8,Clermont Foot,59,38,17,8,13,45,49,-4
-ligue1,Ligue 1,2022,9,Nice,58,38,15,13,10,48,37,11
-ligue1,Ligue 1,2022,10,Lorient,55,38,15,10,13,52,53,-1
-ligue1,Ligue 1,2022,11,Reims,51,38,12,15,11,45,45,0
-ligue1,Ligue 1,2022,12,Montpellier,50,38,15,5,18,65,62,3
-ligue1,Ligue 1,2022,13,Toulouse,48,38,13,9,16,51,57,-6
-ligue1,Ligue 1,2022,14,Stade Brestois 29,44,38,11,11,16,44,54,-10
-ligue1,Ligue 1,2022,15,Strasbourg,40,38,9,13,16,51,59,-8
-ligue1,Ligue 1,2022,16,Nantes,36,38,7,15,16,37,55,-18
-ligue1,Ligue 1,2022,17,Auxerre,35,38,8,11,19,35,63,-28
-ligue1,Ligue 1,2022,18,Ajaccio,26,38,7,5,26,23,74,-51
-ligue1,Ligue 1,2022,19,Estac Troyes,24,38,4,12,22,45,81,-36
-ligue1,Ligue 1,2022,20,Angers,18,38,4,6,28,33,81,-48
 ligue1,Ligue 1,2023,1,Paris Saint Germain,76,34,22,10,2,81,33,48
 ligue1,Ligue 1,2023,2,Monaco,67,34,20,7,7,68,42,26
 ligue1,Ligue 1,2023,3,Stade Brestois 29,61,34,17,10,7,53,34,19
@@ -337,26 +223,6 @@ ligue1,Ligue 1,2024,15,Le Havre,34,34,10,4,20,40,71,-31
 ligue1,Ligue 1,2024,16,Reims,33,34,8,9,17,33,47,-14
 ligue1,Ligue 1,2024,17,Saint Etienne,30,34,8,6,20,39,77,-38
 ligue1,Ligue 1,2024,18,Montpellier,16,34,4,4,26,23,79,-56
-brasileirao,Serie A,2022,1,Palmeiras,81,38,23,12,3,66,27,39
-brasileirao,Serie A,2022,2,Internacional,73,38,20,13,5,58,31,27
-brasileirao,Serie A,2022,3,Fluminense,70,38,21,7,10,63,41,22
-brasileirao,Serie A,2022,4,Corinthians,65,38,18,11,9,44,36,8
-brasileirao,Serie A,2022,5,Flamengo,62,38,18,8,12,60,39,21
-brasileirao,Serie A,2022,6,Atletico Paranaense,58,38,16,10,12,48,48,0
-brasileirao,Serie A,2022,7,Atletico-MG,58,38,15,13,10,45,37,8
-brasileirao,Serie A,2022,8,Fortaleza EC,55,38,15,10,13,46,39,7
-brasileirao,Serie A,2022,9,Sao Paulo,54,38,13,15,10,55,42,13
-brasileirao,Serie A,2022,10,America Mineiro,53,38,15,8,15,40,40,0
-brasileirao,Serie A,2022,11,Botafogo,53,38,15,8,15,41,43,-2
-brasileirao,Serie A,2022,12,Santos,47,38,12,11,15,44,41,3
-brasileirao,Serie A,2022,13,Goias,46,38,11,13,14,40,53,-13
-brasileirao,Serie A,2022,14,RB Bragantino,44,38,11,11,16,49,59,-10
-brasileirao,Serie A,2022,15,Coritiba,42,38,12,6,20,39,60,-21
-brasileirao,Serie A,2022,16,Cuiaba,41,38,10,11,17,31,42,-11
-brasileirao,Serie A,2022,17,Ceara,37,38,7,16,15,34,41,-7
-brasileirao,Serie A,2022,18,Atletico Goianiense,36,38,8,12,18,39,57,-18
-brasileirao,Serie A,2022,19,Avai,35,38,9,8,21,34,60,-26
-brasileirao,Serie A,2022,20,Juventude,22,38,3,13,22,29,69,-40
 brasileirao,Serie A,2023,1,Palmeiras,70,38,20,10,8,64,33,31
 brasileirao,Serie A,2023,2,Gremio,68,38,21,5,12,63,56,7
 brasileirao,Serie A,2023,3,Atletico-MG,66,38,19,9,10,52,32,20
@@ -397,34 +263,6 @@ brasileirao,Serie A,2024,17,Atletico Paranaense,42,38,11,9,18,40,46,-6
 brasileirao,Serie A,2024,18,Criciuma,38,38,9,11,18,42,61,-19
 brasileirao,Serie A,2024,19,Atletico Goianiense,30,38,7,9,22,29,58,-29
 brasileirao,Serie A,2024,20,Cuiaba,30,38,6,12,20,29,49,-20
-argentina,Liga Profesional Argentina,2022,1,Boca Juniors,52,27,16,4,7,34,28,6
-argentina,Liga Profesional Argentina,2022,2,Racing Club,50,27,14,8,5,41,24,17
-argentina,Liga Profesional Argentina,2022,3,River Plate,47,27,14,5,8,43,22,21
-argentina,Liga Profesional Argentina,2022,4,Huracan,47,27,12,11,4,35,21,14
-argentina,Liga Profesional Argentina,2022,5,Atletico Tucuman,46,27,12,10,5,32,22,10
-argentina,Liga Profesional Argentina,2022,6,San Lorenzo,43,27,10,13,4,33,23,10
-argentina,Liga Profesional Argentina,2022,7,Tigre,43,27,11,10,6,41,32,9
-argentina,Liga Profesional Argentina,2022,8,Argentinos JRS,42,27,12,6,9,33,24,9
-argentina,Liga Profesional Argentina,2022,9,Gimnasia L.P.,41,27,11,8,8,26,18,8
-argentina,Liga Profesional Argentina,2022,10,Patronato,40,27,11,7,9,31,27,4
-argentina,Liga Profesional Argentina,2022,11,Newells Old Boys,40,27,11,7,9,26,22,4
-argentina,Liga Profesional Argentina,2022,12,Defensa Y Justicia,40,27,10,10,7,29,27,2
-argentina,Liga Profesional Argentina,2022,13,Talleres Cordoba,35,27,9,8,10,28,26,2
-argentina,Liga Profesional Argentina,2022,14,Independiente,35,27,9,8,10,31,31,0
-argentina,Liga Profesional Argentina,2022,15,Godoy Cruz,35,27,9,8,10,25,29,-4
-argentina,Liga Profesional Argentina,2022,16,Central Cordoba de Santiago,34,27,10,4,13,34,37,-3
-argentina,Liga Profesional Argentina,2022,17,Barracas Central,34,27,8,10,9,31,37,-6
-argentina,Liga Profesional Argentina,2022,18,Estudiantes L.P.,33,27,9,6,12,28,40,-12
-argentina,Liga Profesional Argentina,2022,19,Platense,32,27,7,11,9,23,25,-2
-argentina,Liga Profesional Argentina,2022,20,Rosario Central,32,27,7,11,9,24,28,-4
-argentina,Liga Profesional Argentina,2022,21,Sarmiento Junin,32,27,8,8,11,27,32,-5
-argentina,Liga Profesional Argentina,2022,22,Union Santa Fe,32,27,8,8,11,28,36,-8
-argentina,Liga Profesional Argentina,2022,23,Arsenal Sarandi,30,27,6,12,9,28,29,-1
-argentina,Liga Profesional Argentina,2022,24,Banfield,30,27,7,9,11,23,29,-6
-argentina,Liga Profesional Argentina,2022,25,Colon Santa Fe,29,27,7,8,12,24,36,-12
-argentina,Liga Profesional Argentina,2022,26,Velez Sarsfield,28,27,6,10,11,30,33,-3
-argentina,Liga Profesional Argentina,2022,27,Lanus,21,27,5,6,16,22,40,-18
-argentina,Liga Profesional Argentina,2022,28,Aldosivi,16,27,4,4,19,16,48,-32
 argentina,Liga Profesional Argentina,2023,1,River Plate,61,27,19,4,4,50,20,30
 argentina,Liga Profesional Argentina,2023,2,Talleres Cordoba,50,27,14,8,5,42,23,19
 argentina,Liga Profesional Argentina,2023,3,San Lorenzo,46,27,12,10,5,23,13,10
