@@ -1,7 +1,7 @@
 fecha_captura,Metrica,Equipo/Jugador,Valor,Detalle
-2027-01-01,Racha invicto,Deportes La Serena,6,partidos sin perder
-2027-01-01,Mas derrotas seguidas,Palestino,5,derrotas consecutivas
-2027-01-01,Mejor defensa,Universidad de Chile,24,goles recibidos
-2027-01-01,Promedio goles/partido,Liga,2.82,proxy de xG (no oficial)
-2027-01-01,Goleador absoluto,Fernando Zampedri,30,Universidad Católica
-2027-01-01,Promedio xG/partido,Liga,N/D,requiere proveedor de pago (Opta/Sofascore)
+2027-01-02,Racha invicto,Deportes La Serena,6,partidos sin perder
+2027-01-02,Mas derrotas seguidas,Palestino,5,derrotas consecutivas
+2027-01-02,Mejor defensa,Universidad de Chile,24,goles recibidos
+2027-01-02,Promedio goles/partido,Liga,2.82,proxy de xG (no oficial)
+2027-01-02,Goleador absoluto,Fernando Zampedri,30,Universidad Católica
+2027-01-02,Promedio xG/partido,Liga,N/D,requiere proveedor de pago (Opta/Sofascore)
